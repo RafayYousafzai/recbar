@@ -102,7 +102,7 @@ RecBar's own windows (panel, HUD, toast, countdown and selection overlay) are ex
 ## Requirements
 
 - macOS 15.0+ (ScreenCaptureKit microphone capture needs macOS 15)
-- Xcode / Swift 6.0+
+- Xcode 26+ / Swift 6.0+ (Xcode compiles the adaptive app icon; with only the Command Line Tools the build uses a flat icon)
 
 ## Build & Install
 
